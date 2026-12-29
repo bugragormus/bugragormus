@@ -1,91 +1,40 @@
-<div class="header">
-  <img style="width:100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=header&reversal=false&color=gradient&customColorList=22" />
-</div>
+# Buğra Görmüş
 
-<div align="center">
-  <img height="140" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExN215dzdmYW9vaW1qdDN0dnE2c3IwNHNuMTJ6dXFxZ2Z1ejBwejhvcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/lP8xu5t2DLGG045H8F/giphy.gif" />
-</div>
+Software Engineer & Independent Product Builder · MSc in Artificial Intelligence @ USI, Lugano, Switzerland.
 
-<h1 align="center">Hi! 👋 I'm Buğra</h1>
+I build native macOS and mobile apps, local AI systems, computer vision research, and practical software products.
 
-<p align="center">
-  Software Engineer &amp; Independent Product Builder · MSc in AI @ USI, Lugano 🇨🇭<br/>
-  Building native apps, local AI systems &amp; curious things that actually run.
-</p>
+**[bugragormus.dev](https://bugragormus.dev)** · [LinkedIn](https://linkedin.com/in/bugragormus) · [Résumé (PDF)](https://bugragormus.dev/Bugra_Gormus_CV.pdf) · [bugra.gormus@hotmail.com](mailto:bugra.gormus@hotmail.com)
 
-<div align="center">
-  <a href="https://bugragormus.dev" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=bugragormus.dev&logo=safari&label=&color=181818&logoColor=white&style=for-the-badge" height="26" alt="portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/bugragormus" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="26" alt="linkedin" />
-  </a>
-  <a href="https://bugragormus.dev/Bugra_Gormus_CV.pdf" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Resume&logo=adobeacrobatreader&label=&color=B44730&logoColor=white&style=for-the-badge" height="26" alt="resume" />
-  </a>
-  <a href="https://www.kaggle.com/bugragormus" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Kaggle&logo=kaggle&label=&color=20BEFF&logoColor=white&style=for-the-badge" height="26" alt="kaggle" />
-  </a>
-  <a href="https://www.medium.com/@bugragormus" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Medium&logo=medium&label=&color=12100E&logoColor=white&style=for-the-badge" height="26" alt="medium" />
-  </a>
-</div>
+---
 
-<br/>
+### Selected Work
 
-### 🚀 What I've been building
+| Project | Summary | Links |
+| :--- | :--- | :--- |
+| **[MyGent](https://bugragormus.dev/projects/mygent)** | Native macOS studio orchestrating 8 local AI models (image, LLM, VLM, upscale, speech) under strict memory constraints on Apple Silicon. | [Source](https://github.com/bugragormus/mygent) · [Case study](https://bugragormus.dev/projects/mygent) |
+| **[TakeTrace](https://bugragormus.dev/projects/taketrace)** | Offline video conform tool reconstructing lost editing timelines from exported video and raw camera footage as FCP7 XML and CSV. | [Website](https://taketrace.bugragormus.dev) · [Case study](https://bugragormus.dev/projects/taketrace) |
+| **[OnCue](https://bugragormus.dev/projects/oncue)** | Native Swift/SwiftUI/AVKit media player for macOS with Multi-View, profiles, parental PIN, and Sparkle 2 updates (+ Kotlin Android companion). | [Releases](https://github.com/bugragormus/OnCue-Releases) · [Website](https://oncue.bugragormus.dev/index.html) |
+| **[RetinalVision-XAI](https://bugragormus.dev/projects/retinal-vision)** | Graduation thesis: 6-architecture retinal fundus benchmark (4,127 scans, InceptionV3 93.25% accuracy) with Grad-CAM heatmaps. *Research only.* | [Source](https://github.com/bugragormus/RetinalImagingML) · [Demo](https://huggingface.co/spaces/bugragormus/retinal-vision-xai) |
+| **[ClipCraft Studio](https://bugragormus.dev/projects/clipcraft-studio)** | Local-first Apple Silicon video editing studio built with Tauri and Remotion (10 public releases, latest v0.8.0). | [Releases](https://github.com/bugragormus/clipcraft-studio-releases) · [Case study](https://bugragormus.dev/projects/clipcraft-studio) |
+| **[Padok](https://bugragormus.dev/projects/padok)** | Explainable Gazi Derby prep-race analytics MVP with 2020–2025 historical route reports. | [Source](https://github.com/bugragormus/Padok) · [Live](https://bugragormus.github.io/Padok/) |
 
-- **[MyGent](https://github.com/bugragormus/mygent)** — Native macOS studio orchestrating 8 local AI models on Apple Silicon *(SwiftUI · FastAPI · MLX · llama.cpp)*
-- **[TakeTrace](https://bugragormus.dev/projects/taketrace)** — Offline video conform &amp; timeline recovery as FCP7 XML &amp; CSV *(Python · FFmpeg · VideoToolbox)*
-- **[OnCue](https://github.com/bugragormus/OnCue-Releases)** — Native Swift/AVKit media player for macOS + Kotlin Android companion
-- **[RetinalVision-XAI](https://github.com/bugragormus/RetinalImagingML)** — Thesis: 6-architecture retinal fundus benchmark (93.25%) + [Grad-CAM demo](https://huggingface.co/spaces/bugragormus/retinal-vision-xai)
-- **[ClipCraft Studio](https://github.com/bugragormus/clipcraft-studio-releases)** — Local-first macOS video editor *(Tauri · Remotion)*
-- **[Padok](https://bugragormus.github.io/Padok/)** — Explainable Gazi Derby route analytics *(Python · SQLite)*
+*Also building: **Moon Ticket** (iOS audio journeys, pre-launch), **SETTLY** (Expo gym-partner app), and **NalburOS** (offline-first POS & inventory ledger PWA).*
 
-*Also cooking in private: **Moon Ticket** (iOS sleep journeys), **SETTLY** (gym-partner app), **NalburOS** (offline-first POS PWA).*
+---
 
-<br/>
+### Core Stack
 
-### 🛠 Stack &amp; Tools
+- **Languages:** Python · Swift · TypeScript · JavaScript · C# · Kotlin · SQL
+- **AI & ML:** MLX · mflux · TensorFlow · Keras · OpenCV · scikit-learn · llama.cpp
+- **Apps & Backend:** SwiftUI · AVKit · Tauri · Remotion · Next.js · React · FastAPI · .NET
+- **Data & Infra:** PostgreSQL · SQLite (WAL) · Supabase · Docker · GitHub Actions · FFmpeg
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" height="36" alt="python" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" height="36" alt="swift" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="typescript" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="36" alt="kotlin" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="36" alt="dotnetcore" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="36" alt="nextjs" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/react/61DAFB" height="36" alt="react" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/fastapi/009688" height="36" alt="fastapi" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" height="36" alt="tensorflow" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/opencv/5C3EE8" height="36" alt="opencv" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="36" alt="postgresql" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/supabase/3ECF8E" height="36" alt="supabase" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="36" alt="docker" />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/ffmpeg/007808" height="36" alt="ffmpeg" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="git" />
-</div>
+---
 
-<br/>
+### Experience & Education
 
-<div align="center">
-  <img width="100%" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHV6OG1jYzE0OGswbzkwOWdmMjRtcWxkbjYxbmx0a2U2MjZ4dWdoYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/W4w7TO2Xv3hR45FzRJ/giphy.gif" />
-</div>
-
-<div class="footer">
-  <img style="width:100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&reversal=false&color=gradient&customColorList=22" />
-</div>
+- **Data Scientist & Software Developer** — Kale Group *(Feb 2025 – Sep 2025)*
+- **Software Developer Intern** — Türkiye Vakıflar Bankası T.A.O. *(Jul 2023 – Sep 2023)*
+- **MSc in Artificial Intelligence** — USI, Lugano *(Sep 2025 – Dec 2026, expected)*
+- **BSc in Software Engineering** — Kırklareli University *(2020 – 2024 · GPA 3.34/4.00)*
