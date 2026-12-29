@@ -1,80 +1,40 @@
-<div class="header">
-  <img style="width:100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient&customColorList=22" />
-</div>
+# Buğra Görmüş
 
+Software Engineer & Independent Product Builder · MSc in Artificial Intelligence @ USI, Lugano, Switzerland.
 
-<div align="center">
-  <img height="150" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExN215dzdmYW9vaW1qdDN0dnE2c3IwNHNuMTJ6dXFxZ2Z1ejBwejhvcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/lP8xu5t2DLGG045H8F/giphy.gif"  />
-</div>
-<br>
+I build native macOS and mobile apps, local AI systems, computer vision research, and practical software products.
 
+**[bugragormus.dev](https://bugragormus.dev)** · [LinkedIn](https://linkedin.com/in/bugragormus) · [Résumé (PDF)](https://bugragormus.dev/Bugra_Gormus_CV.pdf) · [bugra.gormus@hotmail.com](mailto:bugra.gormus@hotmail.com)
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/bugragormus" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.medium.com/@bugragormus" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Medium&logo=medium&label=&color=12100E&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="medium logo"  />
-  </a>
-  <a href="https://www.kaggle.com/bugragormus" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Kaggle&logo=kaggle&label=&color=20BEFF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="kaggle logo"  />
-  </a>
-</div>
+---
 
+### Selected Work
 
-<h1 align="center">Hi! 👋 I'm Buğra</h1>
+| Project | Summary | Links |
+| :--- | :--- | :--- |
+| **[MyGent](https://bugragormus.dev/projects/mygent)** | Native macOS studio orchestrating 8 local AI models (image, LLM, VLM, upscale, speech) under strict memory constraints on Apple Silicon. | [Source](https://github.com/bugragormus/mygent) · [Case study](https://bugragormus.dev/projects/mygent) |
+| **[TakeTrace](https://bugragormus.dev/projects/taketrace)** | Offline video conform tool reconstructing lost editing timelines from exported video and raw camera footage as FCP7 XML and CSV. | [Website](https://taketrace.bugragormus.dev) · [Case study](https://bugragormus.dev/projects/taketrace) |
+| **[OnCue](https://bugragormus.dev/projects/oncue)** | Native Swift/SwiftUI/AVKit media player for macOS with Multi-View, profiles, parental PIN, and Sparkle 2 updates (+ Kotlin Android companion). | [Releases](https://github.com/bugragormus/OnCue-Releases) · [Website](https://oncue.bugragormus.dev/index.html) |
+| **[RetinalVision-XAI](https://bugragormus.dev/projects/retinal-vision)** | Graduation thesis: 6-architecture retinal fundus benchmark (4,127 scans, InceptionV3 93.25% accuracy) with Grad-CAM heatmaps. *Research only.* | [Source](https://github.com/bugragormus/RetinalImagingML) · [Demo](https://huggingface.co/spaces/bugragormus/retinal-vision-xai) |
+| **[ClipCraft Studio](https://bugragormus.dev/projects/clipcraft-studio)** | Local-first Apple Silicon video editing studio built with Tauri and Remotion (10 public releases, latest v0.8.0). | [Releases](https://github.com/bugragormus/clipcraft-studio-releases) · [Case study](https://bugragormus.dev/projects/clipcraft-studio) |
+| **[Padok](https://bugragormus.dev/projects/padok)** | Explainable Gazi Derby prep-race analytics MVP with 2020–2025 historical route reports. | [Source](https://github.com/bugragormus/Padok) · [Live](https://bugragormus.github.io/Padok/) |
 
+*Also building: **Moon Ticket** (iOS audio journeys, pre-launch), **SETTLY** (Expo gym-partner app), and **NalburOS** (offline-first POS & inventory ledger PWA).*
 
-<h3 align="left">👨‍💻  About Me</h3>
-<br>
+---
 
+### Core Stack
 
-<p align="center">🎓 Software Engineer & MSc in Artificial Intelligence<br>🧠 Passionate about AI, data, and building innovative software<br>⚡ Always learning, creating, and sharing what I discover</p>
+- **Languages:** Python · Swift · TypeScript · JavaScript · C# · Kotlin · SQL
+- **AI & ML:** MLX · mflux · TensorFlow · Keras · OpenCV · scikit-learn · llama.cpp
+- **Apps & Backend:** SwiftUI · AVKit · Tauri · Remotion · Next.js · React · FastAPI · .NET
+- **Data & Infra:** PostgreSQL · SQLite (WAL) · Supabase · Docker · GitHub Actions · FFmpeg
 
-#
+---
 
+### Experience & Education
 
-<h3 align="left">🛠 Language & Tools</h3>
-<br>
-
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="40" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/php/777BB4" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/react/61DAFB" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-plain.svg" height="40" alt="r logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" height="40" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/numpy/013243" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/supabase/3ECF8E" height="40" alt="supabase logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="docker logo"  />
-</div>
-
-#
-
-<div align="center">
-  <img width="100%" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHV6OG1jYzE0OGswbzkwOWdmMjRtcWxkbjYxbmx0a2U2MjZ4dWdoYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/W4w7TO2Xv3hR45FzRJ/giphy.gif"/>
-</div>
-
-
-<div class="footer">
-  <img style="width:100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient&customColorList=22" />
-</div>
+- **Data Scientist & Software Developer** — Kale Group *(Feb 2025 – Sep 2025)*
+- **Software Developer Intern** — Türkiye Vakıflar Bankası T.A.O. *(Jul 2023 – Sep 2023)*
+- **MSc in Artificial Intelligence** — USI, Lugano *(Sep 2025 – Dec 2026, expected)*
+- **BSc in Software Engineering** — Kırklareli University *(2020 – 2024 · GPA 3.34/4.00)*
